@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176977305697",
+    "project_id": "greencorridor-7f710",
+    "storage_bucket": "greencorridor-7f710.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176977305697:android:973c43f3db593b9df1ca20",
+        "android_client_info": {
+          "package_name": "com.example.green_cor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCinocsd2L_P_eBO1Qx-g8KNo8YxBZmEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
